@@ -81,6 +81,6 @@ app.post('/api/contact', async (req, res) => {
   }
 })
 
-app.listen(port, () => {
+app.listen(port, '127.0.0.1', () => {
   console.log(`HumusGarden API escuchando en http://localhost:${port}`)
 })
